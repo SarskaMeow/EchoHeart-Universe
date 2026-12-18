@@ -1,0 +1,115 @@
+{
+  "baseline": "0940f78a92a52145ade2db2749a9551515cd5e1e",
+  "domain": "otakuoverload.com",
+  "urlEncoding": "SHA-256 of exact UTF-8 URL, no normalization",
+  "nekoFM": {
+    "tiers": {
+      "twilight": [
+        {
+          "freq": "98.4 FM",
+          "name": "LISTEN.moe (24/7 Anime & Vocaloid)",
+          "genre": "Anime & Vocaloid Stream",
+          "url": "76178e4e601ce384669a5cee55671699f1a3e582fcc64fa354d5fe993b134fb7"
+        },
+        {
+          "freq": "91.5 FM",
+          "name": "Gensokyo Radio (J-Rock & Arrangements)",
+          "genre": "Doujin Rock & Arrangements",
+          "url": "aabfef7e8a71bbabf4a1de6be2602fc5438ef3d8f4133c669bc7f374b3769eff"
+        },
+        {
+          "freq": "95.2 FM",
+          "name": "R/a/dio (24/7 Anime & J-Pop)",
+          "genre": "Anime & J-Pop Broadcast",
+          "url": "d07c1c9fc4c973a1af6ace708d02b02e492ad5629d03c062b626fbbf3feb095b"
+        },
+        {
+          "freq": "106.8 FM",
+          "name": "Radio Animu J-Pop Stream",
+          "genre": "Kawaii Beats & Anison Pop",
+          "url": "d144158182f239f602702053908a67e4a1fb1e2b322a1c85dcf78c9dad063d0f"
+        }
+      ],
+      "basement": [
+        {
+          "freq": "88.0 FM",
+          "name": "J-Rock Powerplay Underground",
+          "genre": "Heavy Rock & Guitar Riffs",
+          "url": "9d38aaa5881d30b3f62f0ff57d462633bb4f0b8a299d4625dd68953c04ef30b9"
+        },
+        {
+          "freq": "108.5 FM",
+          "name": "Vocaloid Radio 24/7",
+          "genre": "180 BPM High-Energy Vocaloid",
+          "url": "8cbe32c1a3d6df63f97d32e6bb5d51cea08130e8f98ce085ca49724bbe04bbf2"
+        },
+        {
+          "freq": "95.7 FM",
+          "name": "Japan-a-Radio Vocaloid Set",
+          "genre": "Underground Vocaloid Mixes",
+          "url": "7fdfdfbac9e57a936ebe3047be7f1565958db3bdf90711b4c1da7ac7153a3662"
+        },
+        {
+          "freq": "104.1 FM",
+          "name": "R/a/dio Underground Stream",
+          "genre": "Non-stop High-Quality Anime Beats",
+          "url": "d07c1c9fc4c973a1af6ace708d02b02e492ad5629d03c062b626fbbf3feb095b"
+        }
+      ],
+      "backstage": [
+        {
+          "freq": "101.1 FM",
+          "name": "\ud83c\udfb8 Nightwave Plaza VIP Stream",
+          "genre": "80s City Pop & Vaporwave Hits",
+          "url": "34392d4ae68726c6b78469e102bd1cb77dbbc04e105d4bc2281ac2bdedda897d"
+        },
+        {
+          "freq": "102.5 FM",
+          "name": "\u26a1 Gensokyo Radio HQ Backstage",
+          "genre": "Heavy Guitars & Underground Riffs",
+          "url": "7e3d99bbf847a08d8727b504b61fc5ab9ff9c26f7e7ea3b21232604a720d7b1a"
+        },
+        {
+          "freq": "104.3 FM",
+          "name": "\ud83c\udf38 LISTEN.moe High-Bitrate HQ",
+          "genre": "Underground Anime & Vocaloid Mixes",
+          "url": "d98d55542193d6363489a2045c5a5349aab088beb5b8985c7e15fa12b8928938"
+        },
+        {
+          "freq": "107.9 FM",
+          "name": "\ud83c\udfb9 Japan-a-Radio HD Stream",
+          "genre": "Non-stop High-Quality J-Pop & Rock",
+          "url": "7fdfdfbac9e57a936ebe3047be7f1565958db3bdf90711b4c1da7ac7153a3662"
+        }
+      ]
+    },
+    "presets": [
+      {
+        "name": "J-Pop Powerplay Kawaii \ud83c\udf38",
+        "url": "aabfef7e8a71bbabf4a1de6be2602fc5438ef3d8f4133c669bc7f374b3769eff",
+        "desc": "Asia DREAM Radio \u2022 Kawaii J-Pop"
+      },
+      {
+        "name": "J-Rock Powerplay \u26a1",
+        "url": "d7d5b37b0b723829ea3405ac4a51b44aebc3ebbd471f42c69628cdc78d44f7ac",
+        "desc": "Asia DREAM Radio \u2022 High-Energy J-Rock"
+      },
+      {
+        "name": "J-Club Hip Hop \ud83c\udfa4",
+        "url": "99b407ab5594d6ad1d8bf467008eb9231e7cfb32c6c8e920f0d8a9d8bcc0063b",
+        "desc": "Asia DREAM Radio \u2022 J-Club & Urban"
+      },
+      {
+        "name": "Japan Hits \ud83c\udf99\ufe0f",
+        "url": "9290a92cc3cc0cab5e17daa941b5f28b941eabbf76f88ccbbb807c297a139a93",
+        "desc": "Asia DREAM Radio \u2022 Top Japanese Hits"
+      }
+    ]
+  },
+  "manualReview": [
+    "Radio discovery, playback, station handoff and local library export",
+    "Accounts, age restrictions, balances, badges, inventory, cosmetics and transaction history",
+    "Published content, private masters, music, EchoHeart IP and approved homepage branding",
+    "Hosting, DNS, privileged jobs and authorization boundaries"
+  ]
+}

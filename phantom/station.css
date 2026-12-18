@@ -1,0 +1,13 @@
+#radio-slot button{display:flex;align-items:center;gap:10px;border:0;background:none;font:700 13px system-ui;color:#fff;cursor:pointer;text-align:left;padding:0}
+#radio-slot button>span:first-child{display:grid;place-items:center;background:#bd193c;width:38px;height:38px;border-radius:50%;font-size:16px}
+#radio-slot button small{display:block;color:#c6bdcc;font:600 11px system-ui;letter-spacing:normal;text-transform:none}
+body:not(.phantom) header{position:sticky;top:0;background:#09090efc;z-index:2}
+.home-mark{font:italic bold 23px Georgia;display:flex;align-items:center;color:#fff7ef;text-decoration:none}
+.home-mark img{width:46px;height:42px}
+#dossier{scroll-margin-top:165px}
+@media(max-width:780px){
+ body:not(.phantom) header{gap:6px;padding:10px 0}
+ body:not(.phantom) nav{order:3;width:100%;justify-content:space-between;font-size:13px;gap:4px}
+ .home-mark{font-size:17px}.home-mark img{width:30px}
+ #radio-slot button{font-size:11px;gap:5px}
+}

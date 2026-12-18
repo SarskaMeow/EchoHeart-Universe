@@ -1,0 +1,28 @@
+/* Phantom Underground foundation. Import only on opted-in pages. */
+:root {
+ --phantom-black:#09090e;--midnight-gothic:#17121f;--blood-rose:#820d30;
+ --crimson-pulse:#dc2949;--phantom-violet:#6025a3;--moonlight:#a477df;
+ --dark-sakura:#c780a2;--midnight-teal:#348c96;--silver-moon:#e0dbe8;
+ --surface:var(--phantom-black);--raised:var(--midnight-gothic);
+ --ink:#fff7ef;--secondary:#c6bdcc;--highlight:#ff6179;--rule:#423343;
+ --button:#bd193c;--focus:#e1c5ff;--display:Georgia,"Times New Roman",serif;
+ --body:"Segoe UI",system-ui,sans-serif;--gutter:clamp(20px,5vw,96px);
+ --accent-cyan:#d2b4f9;--accent-pink:var(--highlight);--accent-purple:var(--moonlight);
+ --accent-gold:#f4d4a0;--bg-dark:var(--surface);--text-main:var(--silver-moon);
+ --card-bg:var(--raised);--text-muted:var(--secondary);--text-light:var(--ink);
+}
+.phantom{color-scheme:dark;background:var(--surface);color:var(--ink);font:16px/1.55 var(--body);margin:0}
+.phantom *{box-sizing:border-box}
+.phantom :focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+.phantom :is(a,button,summary){cursor:pointer}
+.phantom a{color:inherit;text-decoration:none}
+.phantom button{font:inherit;color:inherit}
+.phantom .rail{width:min(100% - 2 * var(--gutter),1530px);margin:auto}
+.phantom :is(.label,small,.venue){text-transform:uppercase;letter-spacing:.21em;font:700 12px/1.4 var(--body)}
+.phantom .actions,.phantom .action,.phantom .outline{display:flex;align-items:center;gap:14px}
+.phantom :is(.action,.outline){padding:13px 24px;border:1px solid #aa99aa85;border-radius:4px;font-weight:650;background:#100b14cc;color:#fff}
+.phantom .action{background:linear-gradient(115deg,var(--button),#921634);border-color:#eb4965}
+.phantom .actions span{font-size:20px;line-height:1}
+.phantom .action:hover{background:var(--blood-rose)}
+.phantom .outline:hover{background:var(--raised);border-color:var(--moonlight)}
+.phantom ::selection{color:white;background:var(--blood-rose)}

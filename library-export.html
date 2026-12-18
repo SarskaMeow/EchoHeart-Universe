@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Export your library · Neko FM</title>
+<style>
+body{background:#0e0b19;color:#f6f2ff;font:1rem/1.6 system-ui;margin:8vh auto;padding:0 5%;max-width:44rem}
+a,small{color:#69e9ea}h1{line-height:1.15;font-size:clamp(2rem,6vw,3rem)}
+button{font:inherit;font-weight:bold;cursor:pointer;background:#75eddf;color:#10132a;border:0;border-radius:.6rem;padding:.65rem 1rem}
+button:disabled{opacity:.55}li{overflow-wrap:anywhere;padding:.65rem 0;border-top:1px solid #3c3354}
+ul{list-style:none;padding:0}li a{display:block}#status{color:#ffd6ed}
+</style>
+<main>
+<a href="neko-fm.html">← Neko FM</a>
+<h1>Export your library</h1>
+<p>Use the same browser profile, device and site address where you saved your tracks. This page reads local files without uploading or deleting them.</p>
+<p>The archive includes original audio and saved metadata, which may contain lyrics, prompts or other private notes. On shared devices it can include tracks from other sessions. Keep the archive private.</p>
+<button id="backup" disabled>Download library ZIP</button>
+<p id="status" role="status">Reading this browser’s library…</p>
+<ul id="files"></ul>
+<p>Open the ZIP and play your copies before clearing any site data. Repeat on each device. If your library is large, download individual files below the backup button.</p>
+</main>
+<script src="library-export.js"></script>
+</html>
