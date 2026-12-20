@@ -1,3 +1,9 @@
+## 2026-12-20 | Restricted launch on hold
+
+Shared development/shared handover. Private development/launch-verification verified implementation 506b095. Rebuilt candidate ac9280d from unchanged main 0940f78. Exact manifest, 107 references, five viewport runs, seven dialogs, signal controls, local podcast and export, retired paths, radio guard and both Firestore suites passed. No deployment. Administrator reports published maintenance policy. GitHub bot disabled with no active jobs on final check. HTTP still serves 200. Verify HTTPS redirection, privileged containment, cache handling and temporary radio restriction before requesting final approval. Recheck main, release hashes, browser and emulator tests after any changes. Keep previous licensing limits and backend restrictions. Next action is read-only HTTP redirect retesting after administrator remediation. Defer Phantom Frequencies until launch.
+
+## Prior checkpoint history
+
 # Development progress
 
 **Shared branch** development/shared
