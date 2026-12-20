@@ -1,12 +1,12 @@
 # Development progress
 
 **Shared branch** development/shared
-**Verified implementation** e56c6a92bcd62d05f37244c2223679160bb2be08
+**Verified implementation** 7338224ffc48b35fb9f75a7db7349c9f44e2bbbe
 **Production base at handover** 0940f78a92a52145ade2db2749a9551515cd5e1e
 
 ## Assignment and results
 
-Establish a safe Codex and ChatGPT handover. The shared checkpoint contains 12 reviewed files covering Phantom styles, mark, destination scripts, local library export, world clock and radio guard. The fetched tree matched the local selection. The offline radio guard passed against history for 12 entries and four presets including five drift tests. Node syntax checks passed for the clock, export, gates and signals.
+Establish a safe Codex and ChatGPT handover. The first checkpoint e56c6a9 contains 12 reviewed files covering Phantom styles, mark, destination scripts, local library export, world clock and radio guard. The fetched tree matched the local selection. The offline radio guard passed against history for 12 entries and four presets including five drift tests. Node syntax checks passed for the clock, export, gates and signals.
 
 ## Known gaps and restrictions
 
@@ -19,4 +19,6 @@ Establish a safe Codex and ChatGPT handover. The shared checkpoint contains 12 r
 
 Run python scripts/check_protected.py --history and node --check on each changed script. Use synthetic fixtures for playback, isolation and export tests. For integration require isolated Auth and Firestore regression tests, exact static asset validation, desktop and mobile navigation and administrator evidence before considering release.
 
-Next, compare the private approved homepage source against the fetched shared branch and prepare a narrowly reviewed source-only transfer of index.html and phantom/home.js with a list of external asset requirements. Preserve all six entrances. Do not upload artwork or replace the legacy entry until dependencies and safe navigation are accounted for. Then reconcile isolated hardening and release tooling separately. Follow HANDOVER.md.
+The approved template phantom/index.html.in and phantom/home.js are now shared. Both Git blob IDs match the private sources. Node syntax passed and local Phantom dependencies resolved. Seven dialogs cover six entrances plus Sanctuary. See phantom/README.md for 17 private image dependencies. The template is intentionally inactive.
+
+Next, compare the restricted navigation and playback transformations from private release/homepage.py with the shared template. Prepare a synthetic offline test for all six entrances, Sanctuary and disabled station playback. Keep the legacy entry unchanged until reviewed integration is ready. Security and release tooling still require separate review before transfer. Follow HANDOVER.md.

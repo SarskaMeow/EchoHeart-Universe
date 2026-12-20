@@ -24,7 +24,7 @@ Preserve dirty work separately. On a clean tracking branch use git merge --ff-on
 
 ## Private implementation boundary
 
-The fuller local development/technical-directive branch at 36eda8c has the approved index.html, phantom/home.js, phantom/preview.py for integration, release/build.py for static page templates and navigation, release/homepage.py for restricted output and release/verify_homepage.py for checks. It also contains firebase.json, firestore.rules, security/, release/maintenance.rules, release/PRODUCTION_REVIEW.md, the asset registry, licenses and roadmap. These paths describe the private checkpoint. Do not assume they exist on GitHub. Request only reviewed source slices when needed. Never recreate missing work from the legacy homepage or push the complete private history.
+Shared phantom/index.html.in and phantom/home.js preserve the approved development source. The fuller local development/technical-directive branch at c49d78f has the approved index.html, phantom/home.js, phantom/preview.py for integration, release/build.py for static page templates and navigation, release/homepage.py for restricted output and release/verify_homepage.py for checks. It also contains firebase.json, firestore.rules, security/, release/maintenance.rules, release/PRODUCTION_REVIEW.md, the asset registry, licenses and roadmap. These paths describe the private checkpoint. Do not assume they exist on GitHub. Request only reviewed source slices when needed. Never recreate missing work from the legacy homepage or push the complete private history.
 
 ## Save a checkpoint
 
