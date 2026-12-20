@@ -1,3 +1,13 @@
+## Active public preview | 20 December 2026
+
+[Preview](https://sarskameow.github.io/otaku-overload-preview/) and [Phantom Frequencies](https://sarskameow.github.io/otaku-overload-preview/frequencies.html) are live from the separate SarskaMeow/otaku-overload-preview repository at 7aa1e3d338a473beb0eb9abf0ed9ad7bd108ae03. Shared branch development/shared. Private development/pages-preview test code 46d98ea. The earlier 34-file illustrated build remains local only. Never publish that folder until explicit public repository rights cover every file.
+
+Verified four new text files plus the static marker. Soundcheck is a temporary entry page. The approved homepage stays unchanged. No reused images, logo, audio, records, SDK, external fonts or streams. New HTML, CSS and JS were authored for public preview. Direct provider links only. No account, input sharing, persistent storage, authorization, moderation, backend, schema, billing, rules or migration changes. Keep the protected original catalogue separate. Temporary record selections stay session-local. Test changes against this separate preview and retain prior safe commits for corrective rollbacks. No automatic promotion.
+
+Live Edge checks passed at 1440x960, 390x844, 768x1024 and 320x640 including room navigation, stage lighting, artist disclosures, lounge activation, pause, stop and local silent WAV progression and queue reset. No unexpected external browser requests. Hash checks matched the public files and restricted routes returned 404. Physical hardware and audible quality remain unverified. Next confirm public redistribution scope for the approved assets, then integrate only authorized material and retest. Until then keep original art and episodes private. Production HTTPS redirect, privileged review, cache plan and final approval remain open.
+
+## Historical planning record (superseded)
+
 # Isolated Pages preview
 
 Private source branch development/pages-preview at 699dd1e. Local build only. Creation, publication and public redistribution permission are pending. The production clearance does not extend automatically to public repository history. Never upload the development checkout, reports, manifest, test code, original masters or Git history.
