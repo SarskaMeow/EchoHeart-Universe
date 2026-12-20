@@ -1,0 +1,10 @@
+/assets/echoheart-live/
+*.log
+*.bundle
+.env*
+*.pem
+*.key
+*serviceAccount*.json
+*firebase-adminsdk*.json
+__pycache__/
+node_modules/
