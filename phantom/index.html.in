@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" href="phantom/mark.svg">
+  <title>Otaku Overload — Phantom Underground</title>
+  <link rel="stylesheet" href="phantom/system.css">
+  <link rel="stylesheet" href="phantom/home.css">
+  <link rel="stylesheet" href="phantom/district.css">
+  <script defer src="phantom/home.js"></script>
+</head>
+<body class="twilight-mode phantom">
+<a class="skip" href="#headline">Skip to content</a>
+<header class="mast">
+  <div class="rail">
+    <a href="index.html" class="brand" aria-label="Otaku Overload home">
+      <svg viewBox="0 0 72 60" width="58" height="52" aria-hidden="true"><path fill="currentColor" d="M49 6A25 25 0 1 0 61 40 22 22 0 1 1 49 6M16 20 0 12l7 11 12 4L4 24l8 8 9 1M56 20l16-8-7 11-12 4 15-3-8 8-9 1"/><path fill="currentColor" d="m24 20 10 6 9-1 10-9-1 18-12 12-15-10z"/><path fill="#09090e" d="m28 31 9 2-2 3zm21-2-8 4 2 2z"/><path fill="#e0dbe8" d="m39 1 2 10 6 2-6 2-2 8-2-8-6-2 6-2z"/></svg>
+      <span>Otaku <i>Overload</i></span>
+    </a>
+    <nav aria-label="Main"><a href="#explore">Explore</a><a href="#music" data-gate>Music</a><a href="#stories">Stories</a><a href="#concerts">Concerts</a><a href="#sanctuary" data-gate>My Sanctuary</a></nav>
+    <div id="radio-slot" aria-label="Neko FM player" role="group"></div>
+  </div>
+</header>
+<main>
+ <section class="poster" aria-labelledby="headline">
+  <div class="art"><img src="assets/echoheart-live/landing/district-1920.webp" srcset="assets/echoheart-live/landing/district-960.webp 960w, assets/echoheart-live/landing/district-1440.webp 1440w, assets/echoheart-live/landing/district-1920.webp 1920w" sizes="100vw" alt="Lanterns over a twilight alley lined with a record shop, arcade and caf&#233;. A black cat rests beneath the cherry blossoms." fetchpriority="high"></div>
+  <div class="bill rail">
+   <p class="label"><span class="star">✦</span> Phantom Underground</p>
+   <h1 id="headline">Otaku<br><b>Overload</b></h1>
+   <svg class="scratch" viewBox="0 0 490 33" aria-hidden="true"><path fill="currentColor" d="M0 30 137 10l-12 4L415 1l-35 4 110-3-143 10 5-2L84 24l20-4zM21 32 195 17 95 28z"/></svg>
+   <p class="lede">Anime, Japanese culture and underground music.<br> Pick a district and see where the night takes you.</p>
+   <div class="actions"><a class="action" href="#explore">Explore districts <span>↓</span></a><a class="outline" href="#music" data-gate>Listen now <span>▶</span></a></div>
+  </div>
+ </section>
+ <section class="rail venues" id="explore" aria-labelledby="venue-title">
+  <h2 id="venue-title">Explore the districts</h2>
+  <div class="districts">
+   <a class="portal" href="#music" data-gate><img src="assets/echoheart-live/landing/music-820.webp" srcset="assets/echoheart-live/landing/music-440.webp 440w, assets/echoheart-live/landing/music-820.webp 820w" sizes="(max-width: 640px) 94vw, (max-width: 960px) 46vw, 30vw" alt="Stage lights illuminating the underground concert hall" loading="lazy"><span class="caption"><small>Radio &amp; podcast</small><strong>Music District</strong></span><span class="round" aria-hidden="true">↗</span></a>
+   <a class="portal" href="#universe" data-gate><img src="assets/echoheart-live/landing/academy-820.webp" srcset="assets/echoheart-live/landing/academy-440.webp 440w, assets/echoheart-live/landing/academy-820.webp 820w" sizes="(max-width: 640px) 94vw, (max-width: 960px) 46vw, 30vw" alt="Cherry blossoms outside Sakuraoka Academy" loading="lazy"><span class="caption"><small>Original stories</small><strong>EchoHeart Universe</strong></span><span class="round" aria-hidden="true">↗</span></a>
+   <a class="portal" href="#discovery" data-gate><img src="assets/echoheart-live/landing/festival-820.webp" srcset="assets/echoheart-live/landing/festival-440.webp 440w, assets/echoheart-live/landing/festival-820.webp 820w" sizes="(max-width: 640px) 94vw, (max-width: 960px) 46vw, 30vw" alt="Fox mask and paper lanterns beside festival stalls under fireworks" loading="lazy"><span class="caption"><small>Festival vignette</small><strong>Otaku Discovery</strong></span><span class="round" aria-hidden="true">↗</span></a>
+   <a class="portal" href="#bbs" data-gate><img src="assets/echoheart-live/landing/terminal-820.webp" srcset="assets/echoheart-live/landing/terminal-440.webp 440w, assets/echoheart-live/landing/terminal-820.webp 820w" sizes="(max-width: 640px) 94vw, (max-width: 960px) 46vw, 30vw" alt="A glowing cat on a vintage monitor beside a wall of clues" loading="lazy"><span class="caption"><small>Preview only</small><strong>Underground BBS</strong></span><span class="round" aria-hidden="true">↗</span></a>
+   <a class="portal" href="#community" data-gate><img src="assets/echoheart-live/landing/lounge-820.webp" srcset="assets/echoheart-live/landing/lounge-440.webp 440w, assets/echoheart-live/landing/lounge-820.webp 820w" sizes="(max-width: 640px) 94vw, (max-width: 960px) 46vw, 30vw" alt="Velvet sofas and a black cat in a rose-lit music lounge" loading="lazy"><span class="caption"><small>Closed</small><strong>Community District</strong></span><span class="round" aria-hidden="true">↗</span></a>
+   <a class="portal" href="#collections" data-gate><img src="assets/echoheart-live/landing/boutique-820.webp" srcset="assets/echoheart-live/landing/boutique-440.webp 440w, assets/echoheart-live/landing/boutique-820.webp 820w" sizes="(max-width: 640px) 94vw, (max-width: 960px) 46vw, 30vw" alt="A violet glass orb surrounded by silver wings and collectible pins" loading="lazy"><span class="caption"><small>Library export</small><strong>Phantom Collections</strong></span><span class="round" aria-hidden="true">↗</span></a>
+  </div>
+  <p id="radio-program" hidden aria-live="polite"></p>
+  <article id="stories" class="spotlight">
+   <img src="assets/echoheart-live/landing/band-1200.webp" srcset="assets/echoheart-live/landing/band-640.webp 640w, assets/echoheart-live/landing/band-1200.webp 1200w" sizes="(max-width: 760px) 100vw, 55vw" alt="Aoi, Nekomi, Akari and Sera performing at Neon Cat Moon" loading="lazy">
+   <div><p class="label">✦ &nbsp; EchoHeart originals</p>
+   <h2>Girls of Phantom</h2>
+   <p>Nekomi takes the lead on guitar, Sera plays keys, Aoi holds the bass line and Akari drives the drums. In their world, every set keeps Dissonance from spilling into the city.</p>
+   <div class="actions"><a href="GirlsofPhantom.html#dossier">Meet the four ↗</a><a href="#music" data-gate>Music District →</a></div>
+   <p id="concerts"><strong>EchoHeart Live</strong> · Prerecorded virtual concerts<br><span id="next-performance">No dates announced.</span></p></div>
+  </article>
+  <div id="announcement" hidden></div>
+  <dialog id="sanctuary" aria-labelledby="sanctuary-title">
+   <form method="dialog"><button aria-label="Close" autofocus>×</button></form>
+   <div class="gateway"><small>Accounts unavailable</small><h2 id="sanctuary-title">My Sanctuary</h2>
+   <p>Your wallet and personal items are private. Account services and purchases are closed.</p>
+   <div class="reserved"><span>Echo Orbs —</span><button disabled>Profile</button><button disabled>Inventory</button><button disabled>Shop</button></div>
+   <a href="#collections" data-gate>Phantom Collections →</a></div>
+  </dialog>
+  <dialog id="music" aria-labelledby="music-title">
+   <form method="dialog"><button aria-label="Close" autofocus>×</button></form>
+   <div class="gateway"><small>Radio &amp; podcast</small><h2 id="music-title">Music District</h2><p>Choose a station or listen to the first episode of EchoHeart Whisper.</p><a href="neko-fm.html">Open Neko FM ↗</a><a href="podcast.html">Play the podcast ↗</a></div>
+  </dialog>
+  <dialog id="universe" aria-labelledby="universe-title">
+   <form method="dialog"><button aria-label="Close" autofocus>×</button></form>
+   <div class="gateway"><small>Original stories</small><h2 id="universe-title">EchoHeart Universe</h2><p>Start at Sakuraoka Academy. Meet four musicians who use sound to hold back a supernatural force called Dissonance.</p><a href="GirlsofPhantom.html#dossier">Read the band dossier ↗</a><a href="#stories">See the spotlight ↓</a></div>
+  </dialog>
+  <dialog id="discovery" aria-labelledby="discovery-title">
+   <form method="dialog"><button aria-label="Close" autofocus>×</button></form>
+   <div class="gateway"><small>Festival vignette</small><h2 id="discovery-title">Otaku Discovery</h2><p><em>One last lantern · Original fiction</em></p><p>At midnight the stalls folded away. One paper lantern kept swinging above the empty steps. Someone inside it was humming the tune I’d just won at the arcade.</p><a href="#music" data-gate>Explore the music district →</a></div>
+  </dialog>
+  <dialog id="bbs" aria-labelledby="bbs-title">
+   <form method="dialog"><button aria-label="Close" autofocus>×</button></form>
+   <div class="gateway"><small>Preview only</small><h2 id="bbs-title">Underground BBS</h2><p>Rumours, coded messages and supernatural investigations are planned for this fictional bulletin board. No cases are open.</p><a href="#discovery" data-gate>Read a short mystery →</a></div>
+  </dialog>
+  <dialog id="community" aria-labelledby="community-title">
+   <form method="dialog"><button aria-label="Close" autofocus>×</button></form>
+   <div class="gateway"><small>Closed</small><h2 id="community-title">Community District</h2><p>The lounge is closed. Chat, posting and private messages are unavailable. You can still listen to the podcast as a guest.</p><a href="podcast.html">Explore the podcast ↗</a></div>
+  </dialog>
+  <dialog id="collections" aria-labelledby="collections-title">
+   <form method="dialog"><button aria-label="Close" autofocus>×</button></form>
+   <div class="gateway"><small>Library export</small><h2 id="collections-title">Phantom Collections</h2><p>Save a copy of local tracks using the original device, browser profile and site address. Echo Orb purchases and inventory access are unavailable.</p><a href="library-export.html">Export saved audio ↗</a><a href="#sanctuary" data-gate>My Sanctuary →</a></div>
+  </dialog>
+  <details>
+    <summary>EchoHeart · Sub-Stage console</summary>
+    <p>Fictional network monitor. Select any reading to cycle its signal.</p>
+    <div class="hud-grid">
+        <button class="hud-metric-btn" id="btn-gate">
+          <span id="text-gate">[Sub-Stage Gate: Online]</span>
+          <span class="hud-click-icon">↻</span>
+        </button>
+        <button class="hud-metric-btn" id="btn-node">
+          <span id="text-node">[Node Frequency: 108.0 MHz]</span>
+          <span class="hud-click-icon">↻</span>
+        </button>
+        <button class="hud-metric-btn" id="btn-dissonance">
+          <span id="text-dissonance">[Dissonance Static: Low]</span>
+          <span class="hud-click-icon">↻</span>
+        </button>
+        <button class="hud-metric-btn" id="btn-sync">
+          <span id="text-sync">[Heart Sync Circuit: Resonant]</span>
+          <span class="hud-click-icon">↻</span>
+        </button>
+      </div>
+      </details>
+ </section>
+</main>
+  <script src="phantom/gates.js"></script>
+  <script src="phantom/signals.js"></script>
+  <script src="music-player.js"></script>
+
+  <!-- GLOBAL SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <p class="copyright-text">&copy; 2026 Otaku Overload &amp; Neko FM. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <span class="footer-divider">•</span>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
