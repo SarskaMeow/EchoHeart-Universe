@@ -1,3 +1,11 @@
+## Approved Phantom Frequencies direction
+
+The creator selected the Gothic Rock entrance for Phantom Frequencies / Beyond the Sound. Use the private GothRock build as the visual baseline. Retain the original all-women live-house concept, restrained editorial type, black and crimson palette, blue stage lights and five illustrated entrances. These concept musicians have no assigned EchoHeart identity. Preserve the separately approved Otaku Overload homepage.
+
+Visual approval supersedes earlier design review requests. Public redistribution is still unconfirmed. Keep the artwork private. Public preview 8899388 remains unchanged. Next document the public rights decision for the exact artwork before any preview update. Retest navigation, player continuity and mobile crops before publishing. Production remains on hold.
+
+## Previous checkpoint
+
 ## Phantom Frequencies Phase 2 | Visual approval pending
 
 The public [music district](https://sarskameow.github.io/otaku-overload-preview/frequencies.html) runs from SarskaMeow/otaku-overload-preview at 8899388494b3739f02da175790a08ca27d0689f7. Development handover is development/shared. The private test branch is development/frequencies-2 at 8c88116. Production 0940f78 remains separate. The previous preview checkpoint is 7aa1e3d. Use a corrective commit for preview rollback.
