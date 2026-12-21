@@ -1,3 +1,24 @@
+## Phantom Frequencies Phase 2 | Visual approval pending
+
+The public [music district](https://sarskameow.github.io/otaku-overload-preview/frequencies.html) runs from SarskaMeow/otaku-overload-preview at 8899388494b3739f02da175790a08ca27d0689f7. Development handover is development/shared. The private test branch is development/frequencies-2 at 8c88116. Production 0940f78 remains separate. The previous preview checkpoint is 7aa1e3d. Use a corrective commit for preview rollback.
+
+The first Phase 2 release shipped before the new visual direction. See [the successful build](https://github.com/SarskaMeow/otaku-overload-preview/actions/runs/50739172526). The new Phantom Frequencies / Beyond the Sound. live-house entrance is a separate local approval build. Do not publish the review artwork, copy its anonymous vocalist into band canon, redesign the approved homepage or restore the striped sunset in the new concept. Next review the desktop and phone entrance with the creator and resolve public repository rights or replace the private art sheet with approved artwork before updating the public preview.
+
+### Implementation and limits
+
+- frequencies.html, frequencies.css and frequencies.js contain the persistent desk, hash navigation, search, favorite filter, local playlist management, room sounds, venue and profiles. Navigation keeps audio alive within the document. Reload clears session data. Local record sleeves are placeholders.
+- Four public-tier catalogue names. Gensokyo Radio and R/a/dio link to their provider sites. No direct streams cleared. No live provider telemetry or outside player control. Preserve the original 12 entries and tiers privately.
+- score.js renders Last Train in Violet from a fixed original note sequence. It is an independent preview soundcheck, never a Girls of Phantom release. Clock slots every 120 seconds, 64 seconds of playback. Late joins and resumed scheduled playback follow device time. Replay is independent. Device clock skew and output latency can differ. No synchronization server, recording uploads or AI service.
+- No confirmed individual releases or band album files in scope. Keep future releases undated. The approved homepage and podcast retain their previous domain-only restrictions.
+
+### Verification and Firebase review
+
+Private release/check_pages.py compared all seven served files to Git and checked blocked paths. release/phase2_test.py exercised the live Edge site at 1440, 390, 768 and 320 pixels. Simulated 30-second joins gave absolute media-time errors of 97, 102, 83 and 102 ms after 1.25 seconds. Search, favorite filtering, member routes, cross-room playback, countdown transition, replay, ambient switches, silent file playback and playlist reset passed. These are emulated screens and playback positions, not hardware or audible sync measurements. Recheck all after visual approval.
+
+No Firebase dependency, accounts, membership, payment, user posts, moderation endpoint, collection access, age gate changes, migration, billing or rules changes. Files remain in memory. No storage or tracking. No premium station exposure. Static hosting and local browser processing only. Production still needs HTTPS enforcement, privileged review, cache handling and final approval.
+
+## Previous verification history
+
 ## Active public preview | 20 December 2026
 
 [Preview](https://sarskameow.github.io/otaku-overload-preview/) and [Phantom Frequencies](https://sarskameow.github.io/otaku-overload-preview/frequencies.html) are live from the separate SarskaMeow/otaku-overload-preview repository at 7aa1e3d338a473beb0eb9abf0ed9ad7bd108ae03. Shared branch development/shared. Private development/pages-preview test code 46d98ea. The earlier 34-file illustrated build remains local only. Never publish that folder until explicit public repository rights cover every file.
