@@ -1,3 +1,19 @@
+## Neko FM / Gothic Rock studio
+
+[Open Neko FM](https://sarskameow.github.io/otaku-overload-preview/frequencies.html#radio). Public preview repository otaku-overload-preview at b85cd4fc56fb25d20b3dd3f1b66fa27aaf6b37c6. [GitHub build](https://github.com/SarskaMeow/otaku-overload-preview/actions/runs/50745374215). Shared handover development/shared, private tests development/neko-studio at 5199f18. Revert through a reviewed preview-only corrective commit using 8899388 as the prior version. Never merge the preview into production.
+
+Four Twilight entries are listed in original order with original labels and genre strings. Basement and Backstage remain private. All twelve source slots and four synth presets matched the production-history guard. Four provider pages responded, with no evidence of direct audio or metadata permission. Keep listening external. The persistent desk controls local and preview audio only. Browser network status does not verify stations. Opened links and listener-confirmed plays are separate. Only known station IDs persist in namespaced local storage, with a clear option. No Firebase or account access, new API, server polling, moderation changes, age changes, migration or paid service.
+
+New studio visuals, genre and dial search, studio picks, favorites, history and mute. Stage progress and section labels, listening-room sleep timer, band member search and queue reordering are available. See MUSIC_DESIGN.md on the shared branch and phantom/DESIGN.md privately. Use the private NekoStudio folder for the full illustrated review. Keep original Gothic Rock entrance and generated studio art out of the public repository.
+
+Private commands from the development checkout include python release/neko_audit.py, python release/neko_test.py OUTPUT --local, python release/neko_test.py OUTPUT --private, python release/check_pages.py and python release/neko_test.py OUTPUT. Requires local Playwright and Edge. Recheck the protected system guard and playback after changes. External visits are simulated during automated interaction checks. Physical device and audible quality remain unverified.
+
+Live and isolated Edge checks passed at widths 1440, 390, 768 and 320. Simulated late joins on the hosted site measured 86, 101, 92 and 102 ms of media-time difference respectively. These figures do not measure physical device or acoustic synchronization.
+
+Next focused assignment is the Neon Cat Moon performance schedule and verified media catalogue, subject to creator direction. Require independent station embedding and metadata permission before bringing provider playback into the desk. Keep the separate production hold for HTTPS, privileged controls, cache handling and final authorization.
+
+## Prior checkpoints
+
 ## Approved Phantom Frequencies direction
 
 The creator selected the Gothic Rock entrance for Phantom Frequencies / Beyond the Sound. Use the private GothRock build as the visual baseline. Retain the original all-women live-house concept, restrained editorial type, black and crimson palette, blue stage lights and five illustrated entrances. These concept musicians have no assigned EchoHeart identity. Preserve the separately approved Otaku Overload homepage.
