@@ -1,3 +1,19 @@
+## Midnight Resonance Lounge / preview handover
+
+[Enter the lounge](https://sarskameow.github.io/otaku-overload-preview/frequencies.html#lounge) · [Pages build](https://github.com/SarskaMeow/otaku-overload-preview/actions/runs/51610433267)
+
+Shared branch development/shared. Separate otaku-overload-preview main at 736fb94191a321ec3a6db3dceaf787bb31b1a8bd. Private regression checkpoint development/midnight-rooms b072295. Fetch upstream changes before resuming. To roll back use a reviewed preview-only revert to d41188f.
+
+Four provisional rooms now offer a local mix, ambient-only mode, desk timer, motion preferences, fullscreen and opt-in synchronized demo listening. The sole bundled music selection is Last Train in Violet. No album is booked. Only levels, blend selection and motion preference persist per room in phantom.rooms.v1.*. Clear site storage to reset. Timer deadlines and audio sources stay in memory.
+
+### Verification
+
+Edge tests on the deployed preview exercised navigation, all four ambient presets, standalone music, mixer pause and resume, saved levels and motion, fullscreen entry and exit, provider handoff, venue replay, record takeover and accelerated timer expiry. Party entry at 25 seconds used a simulated device clock. Absolute media drift after 700 ms was 65 ms at 1440 px, 59 ms at 390 px and 61 ms at 320 px. File hashes matched and protected paths returned 404. Local shared regression covered radio, venue, profiles and collections at 1440, 768, 390 and 320 pixels.
+
+No known blocking regression. External provider playback is outside desk control. Tests simulate the link handler without streaming station content. Phone widths are emulated. Next check physical Android and iOS audio resumption, background timer throttling, volume and fullscreen. Confirm room names and public redistribution rights before adding new music.
+
+Static changes only. No accounts, Firebase access, permission, moderation, age, schema, rules, index, migration, cost or production changes. Keep the existing production security hold, radio restrictions and public asset clearance requirements.
+
 ## Neon Cat Moon / Preview verification
 
 [Open the venue](https://sarskameow.github.io/otaku-overload-preview/frequencies.html#stage) · [Pages build](https://github.com/SarskaMeow/otaku-overload-preview/actions/runs/51607758874)

@@ -16,3 +16,11 @@ Use the live testing branch only for permitted assets. The private Gothic Rock e
 Preview only. The entrance uses the existing hall illustration. Original moon.svg draws the cat crescent, truss, guitar stacks, drum riser and keys without third-party artwork or embedded resources. Keep the full rig visible, cue colors restrained and text outside the stage on phones. The controls support reduced motion and unlit effects. Keep poster copy separate from the demo.
 
 events.js supplies the offset anchor, IANA zone, repeat interval, duration, phase offsets and timestamped lighting cues. The repeating set uses the existing score.js preview instrumental Last Train in Violet. No new recording or artist likeness. Future artist bookings require public repository redistribution rights and verified event details before replacing any demonstration. frequencies.js owns the shared desk, scheduled drift correction and independent replay. No production endpoint or new service.
+
+## Midnight Resonance Lounge / listening rooms
+
+Provisional names. The Midnight Lounge uses warm lamplight and a tufted sofa. Moonlit Terrace opens onto a skyline. The Velvet Room frames a turntable. Rainfall Sanctuary looks out through wet glass. Use quieter motion and warmer ivory text than the stage. Original rooms.svg contains only vector shapes and local fragments. No private or third-party imagery.
+
+Add an entry to rooms.js, its matching rooms.svg fragment and a rooms.css view selector. Keep the platform, velvet and rain hash links stable. The existing demo is Last Train in Violet in every room. Bed presets reuse the preview ambience. The Velvet Room favors the first visitor-added record. The room mixer leaves the collection queue intact. A launch replaces desk audio. Navigation alone keeps the current mix. External stations remain provider links.
+
+The party button uses occurrence and startShow with the same moonShow slot as Neon Cat Moon. A future album needs a cleared master, explicit start and duration, track offsets and an approved schedule. No new recording, collection uploads or advertised booking.
