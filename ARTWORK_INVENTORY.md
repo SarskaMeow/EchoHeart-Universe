@@ -60,3 +60,23 @@ Keep the approved Gothic Rock house master (1536×1024 source) and all five exis
 Use art.css in the preview. Set --NAME-wide and --NAME-phone to reviewed local WebP URLs on :root, using the exact slot names above. Station tiles use --station-ID. The salon currently shares midnight. The 740 px media query chooses phone art with wide fallback. Confirm the asset exists before enabling a URL. CSS cannot recover from a declared URL returning 404. Retire legacy tint filters for approved replacements. Keep the stage light wash and lounge reflections separate and disable movement under reduced motion. Keep actual people, artist identity and release metadata in visible text. Do not depict the band playing an unrelated demo.
 
 Review crops at 320, 390, 768 and 1440 px, including fullscreen. Check eye lines, instruments, sign readability, text contrast, keyboard focus, unchanged timing and single-source audio. Expand the public file allowlist only for reviewed deliverables. Revert the slot declaration to restore its placeholder. No original file belongs in that commit.
+
+## Renaissance private review additions
+
+No public distribution decision is implied. Preserve masters unchanged. These are local review derivatives. The earlier placeholder inventory still describes the public baseline. In this proposal the original approved district, radio studio, house, stage, band and performance portraits replace their preview substitutes. Use only the band and established locations in official pages.
+
+|Private asset|Subject and composition|Pixels|Responsive framing and motion|Source and status|
+|---|---|---|---|---|
+|pod.webp|Hana, auburn bun and mustard sweater, broadcast mic|762×506|Split layout to full-width, lamp and level layers|New generated cast sheet, proposed|
+|shop.webp|Manga readers in mint and pink at Tokyo shop|762×506|Magazine spread to top image, pointer reflection|Same sheet, proposed|
+|case.webp|Silver-bob investigator at board|762×506|Focus right, text moves below face, rain|Same sheet, proposed|
+|cafe.webp|Olive-haired café regular and tabletop group|762×506|Arch crop to full-width, lamp wash|Same sheet, proposed|
+|midnight.webp|Velvet salon listener|762×506|Right focal area, lamp glow|New generated rooms sheet, proposed|
+|platform.webp|Headphones above Tokyo rail line|762×506|Right focal area, reflection|Same sheet, proposed|
+|velvet.webp|Listening booth with turntable|762×506|Right focal area, lamp|Same sheet, proposed|
+|rain.webp|Window seat and warm cup|762×506|Right focal area, rain|Same sheet, proposed|
+|misato.webp|Lighting technician at console|762×1018|Portrait tile, static|Prior private supporting diptych, proposed|
+|nao.webp|Archivist with record sleeve|762×1018|Portrait crop, static|Prior private supporting diptych, proposed|
+|gate, class, cavern WebPs|Academy, classroom and Sub-Stage|Bounded to 1400 px wide|Full location then 16:10 details|Existing site location sources, hold|
+
+The supporting cast remains separate from canon. All new illustration sheets were created with the built-in image tool for private review. No online artwork generation occurs during visits.

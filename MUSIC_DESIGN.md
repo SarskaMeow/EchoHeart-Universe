@@ -40,3 +40,7 @@ The party button uses occurrence and startShow with the same moonShow slot as Ne
 global.css owns shared spacing, ivory type, rose accents and responsive navigation. global.js separates the platform menu from internal Music links. Use one persistent listening desk, concise editorial headings and illustrations with left text clearance on desktop and lower shadow on mobile. The 1060 px breakpoint switches to an expandable drawer. Home combines a district entrance, real schedule state, featured band, editorial selection and six illustrated routes.
 
 The proposed next layouts are studio console, performance floor, quiet listening rooms, magazine archive, record shop, official band feature and illustrated Otaku field notes. Keep them distinct and retain each working player and data source. Department rollout requires visual approval.
+
+## Renaissance active private prototype
+
+The eight destinations in [Renaissance](RENAISSANCE.md) supersede the earlier navigation proposal. Keep all venues and listening rooms within Music. Preserve Home as an illustrated culture district, Podcasts as a warm listening studio, Otaku as a light magazine, Mysteries as an evidence desk, Community as a guest notice board, Girls of Phantom as an official artist feature and EchoHeart as a cinematic location reader. Retain the persistent desk and the reduced motion setting across all routes. Use world.css and world.js for shared visual behavior. Never use generated supporting characters as official band or universe artwork.

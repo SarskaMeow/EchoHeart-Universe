@@ -1,3 +1,7 @@
+## Renaissance / private eight-destination review
+
+See [navigation, functionality inventory, test results and next assignment](RENAISSANCE.md). Shared branch development/shared. Preview code development/renaissance at 0d6438d, private packaging 1fe0301. The eight-tab shell supersedes the seven-tab proposal. No deployment. Review the private gallery before deciding on character animation layers. Current limitations include emulated device testing, private distribution restrictions and incomplete environment motion. Keep security holds intact.
+
 ## Global navigation and homepage / awaiting visual approval
 
 Shared branch development/shared. Code-only review in SarskaMeow/otaku-overload-preview development/global-experience at a1c8c1463ad027ef5077a2b380368d692c179025. Pages main remains 7e8cb78. Private builder and Edge tests on development/global-experience a87218d. Retrieve changes from both repositories before resuming. Open the private GlobalReview/site/index.html for the illustrated proposal. GitHub deliberately omits private art. Use frequencies.html#home on the code branch. Keep the deployed branch separate.
