@@ -34,3 +34,9 @@ Provisional names. The Midnight Lounge uses warm lamplight and a tufted sofa. Mo
 Add an entry to rooms.js, its matching rooms.svg fragment and a rooms.css view selector. Keep the platform, velvet and rain hash links stable. The existing demo is Last Train in Violet in every room. Bed presets reuse the preview ambience. The Velvet Room favors the first visitor-added record. The room mixer leaves the collection queue intact. A launch replaces desk audio. Navigation alone keeps the current mix. External stations remain provider links.
 
 The party button uses occurrence and startShow with the same moonShow slot as Neon Cat Moon. A future album needs a cleared master, explicit start and duration, track offsets and an approved schedule. No new recording, collection uploads or advertised booking.
+
+## Global design proposal / approval pending
+
+global.css owns shared spacing, ivory type, rose accents and responsive navigation. global.js separates the platform menu from internal Music links. Use one persistent listening desk, concise editorial headings and illustrations with left text clearance on desktop and lower shadow on mobile. The 1060 px breakpoint switches to an expandable drawer. Home combines a district entrance, real schedule state, featured band, editorial selection and six illustrated routes.
+
+The proposed next layouts are studio console, performance floor, quiet listening rooms, magazine archive, record shop, official band feature and illustrated Otaku field notes. Keep them distinct and retain each working player and data source. Department rollout requires visual approval.

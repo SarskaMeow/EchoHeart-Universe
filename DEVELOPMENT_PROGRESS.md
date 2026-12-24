@@ -1,3 +1,13 @@
+## Global navigation and homepage / awaiting visual approval
+
+Shared branch development/shared. Code-only review in SarskaMeow/otaku-overload-preview development/global-experience at a1c8c1463ad027ef5077a2b380368d692c179025. Pages main remains 7e8cb78. Private builder and Edge tests on development/global-experience a87218d. Retrieve changes from both repositories before resuming. Open the private GlobalReview/site/index.html for the illustrated proposal. GitHub deliberately omits private art. Use frequencies.html#home on the code branch. Keep the deployed branch separate.
+
+Implemented seven global destinations, native disclosure menus, mobile drawer, disabled Sanctuary dialog, district links, editorial home, daily picks and the venue clock. Otaku, EchoHeart and Community pages are introductory studies. Existing department interiors await visual approval. No album release, live broadcast or community access implied.
+
+Tested the local package in Edge at 1440, 390 and 320 px. Checked radio to archive to home with demo playback continuing, Sanctuary dismissal and Otaku route. Physical devices, screen readers and full department regression on the new shell remain pending. No Firebase, auth, schema, ownership, moderation, age, rules, storage, migration, billing or production changes. No private assets on the code branch.
+
+Next obtain creator feedback on hierarchy, artwork framing and mobile navigation before applying departmental layouts. Extend the release inventory and navigation tests before any promotion. Do not publish private assets.
+
 ## Art direction / permanent correction
 
 [Inventory](ARTWORK_INVENTORY.md) · [Design guide](MUSIC_DESIGN.md) · [Preview](https://sarskameow.github.io/otaku-overload-preview/frequencies.html#home) · [Workflow](https://github.com/SarskaMeow/otaku-overload-preview/actions/runs/51612376995)
