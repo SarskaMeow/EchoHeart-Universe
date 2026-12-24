@@ -1,3 +1,15 @@
+## Art direction / permanent correction
+
+[Inventory](ARTWORK_INVENTORY.md) · [Design guide](MUSIC_DESIGN.md) · [Preview](https://sarskameow.github.io/otaku-overload-preview/frequencies.html#home) · [Workflow](https://github.com/SarskaMeow/otaku-overload-preview/actions/runs/51612376995)
+
+Shared branch development/shared. Preview 7e8cb7887a4c5bbd2d981159a91c387972b1e87f. Private test branch development/art-direction bfab32d. Fetch both upstreams before resuming. Recovery is a preview-only revert to 736fb94.
+
+Audited five public SVGs and the CSS substitutes. Separately inventoried 44 tracked shared images by file, dimensions and digest in the private review package. Existing detailed artwork remains intact. Added visible placeholder labels and responsive CSS hooks with no new public images. Two original supporting cast proposals remain private pending creator review.
+
+Full local shared regression passed at widths 320, 390, 768 and 1440. A prior intermittent moonShow initialization error at 320 did not reproduce after increasing the local server queue. Cause unconfirmed. Retest repeated cold loads on physical phones. Checked responsive fallback and test crop selection at 320, 390 and 1440 in Edge locally and on Pages. Published file hashes matched and restricted paths returned 404. No new server, Firebase dependency, credentials, storage, account, moderation, age, authorization, rule, index, migration, payment or cost changes. Production hold remains.
+
+Next review the private lighting technician and archivist concepts, then verify public source redistribution for the preserved studio master before activating the first two crops. No automatic clearance. Keep station and band restrictions intact.
+
 ## Midnight Resonance Lounge / preview handover
 
 [Enter the lounge](https://sarskameow.github.io/otaku-overload-preview/frequencies.html#lounge) · [Pages build](https://github.com/SarskaMeow/otaku-overload-preview/actions/runs/51610433267)

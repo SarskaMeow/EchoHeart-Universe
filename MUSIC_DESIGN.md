@@ -1,5 +1,15 @@
 # Music district design guide
 
+## Permanent illustration standard
+
+The public Soundcheck vinyl, district skyline, booth host, venue drawings, room scenes and repeated sleeve patterns are temporary review aids only. This supersedes earlier descriptions of final vector scenes. Preserve approved detailed Phantom Underground and Phantom Frequencies compositions, including their private masters and existing responsive versions. Keep functional symbols and branding separate from scenic art.
+
+Commission cinematic contemporary Japanese Gothic Rock anime. Build each scene around an identifiable place and an expressive focal point. Show lived-in instruments, believable hands and equipment, detailed textiles, layered foregrounds, reflected light and atmospheric depth. Use black, crimson and midnight violet with restrained blue and warm practical lights. No new simplified cartoon or geometric stand-ins. Keep temporary artwork labeled until replaced.
+
+Create distinct supporting staff through posture, facial structure, dress, jobs and silhouettes. Misato and Nao are private design proposals. Neither is a band member. Preserve established band references exclusively for verified band contexts. No borrowed franchise designs or unapproved likenesses.
+
+Review wide and mobile crops independently. Protect eyes and instruments from title overlays. Keep lighting removable and motion optional. Never bake controls, status or meaningful text into imagery. Verify public source distribution separately from website display rights and record the creator's decision before activation. The [artwork inventory](ARTWORK_INVENTORY.md) defines each slot and its current status.
+
 ## Phantom Frequencies / Beyond the Sound.
 
 Retain the approved Gothic Rock entrance. Keep its five illustrations, editorial type, black, crimson and violet base and restrained blue light. Each department needs a distinct focal scene. No striped sunsets or substitute homepage. Treat the illustrated performers as visual concepts, never assign them to the fictional band without approval.
