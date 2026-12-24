@@ -1,3 +1,27 @@
+## Neon Cat Moon / Preview verification
+
+[Open the venue](https://sarskameow.github.io/otaku-overload-preview/frequencies.html#stage) · [Pages build](https://github.com/SarskaMeow/otaku-overload-preview/actions/runs/51607758874)
+
+Shared branch development/shared. Preview repository otaku-overload-preview main verified at d41188fced54acbc43793f6d976023bcda528fa2. Local development/neon-cat-moon tests at 94978fd. Use a reviewed preview-only revert to b85cd4f if required. Fetch both repositories before further work.
+
+Delivered the concert floor, artist spotlight, three upcoming slots, recent scheduled slots and independent replay. The schedule repeats every two minutes. Try Join in sync during the 64-second instrumental or Replay from start anytime. The archive contains repeats of one demo, with no Girls of Phantom recording or booking.
+
+### Test report
+
+Headless Edge on the deployed preview with simulated browser clocks and user-initiated playback. Absolute difference between audio position and browser clock after joining at 35 seconds, sampled about 950 ms after activation.
+
+|Viewport|Local zone|Drift|
+|---|---|---|
+|1440 × 960|America/New_York|93 ms|
+|390 × 844|Asia/Tokyo|78 ms|
+|320 × 640|Europe/London|85 ms|
+
+Passed all seven phase boundaries, visitor zone label, horizontal fit, OS reduced motion, fullscreen mode entry and exit, end stop, replay through a clock jump and simulated missing media. Pages build and byte comparison passed. Restricted path probes returned 404. Local shared-player regression passed at widths 1440, 768, 390 and 320 including Neko FM, artist profiles, lounge and records. Original station references remain protected.
+
+No known blocking browser issue. Device clock error affects scheduled sync. Automated viewport tests do not verify hardware audio latency, physical phone fullscreen, assistive technology or actual cross-device sync. Next step is a paired Android and iPhone test on the same scheduled slot, including background recovery and VoiceOver or TalkBack. Recheck replay across the next start.
+
+Static preview only. No Firebase reads or writes, auth changes, account exposure, billing or paid service. Keep production on hold pending administrator containment and production security verification. No private art or recordings, direct radio streams or new artist canon. Require documented public repository distribution rights before adding media.
+
 ## Neko FM / Gothic Rock studio
 
 [Open Neko FM](https://sarskameow.github.io/otaku-overload-preview/frequencies.html#radio). Public preview repository otaku-overload-preview at b85cd4fc56fb25d20b3dd3f1b66fa27aaf6b37c6. [GitHub build](https://github.com/SarskaMeow/otaku-overload-preview/actions/runs/50745374215). Shared handover development/shared, private tests development/neko-studio at 5199f18. Revert through a reviewed preview-only corrective commit using 8899388 as the prior version. Never merge the preview into production.
